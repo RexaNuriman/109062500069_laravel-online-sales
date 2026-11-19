@@ -13,5 +13,4 @@ Route::middleware('guest')->group(function () {
 Route::post('/logout', [AuthController::class, 'logout'])
     ->middleware('auth')
     ->name('logout');
-
-Route::get('/', fn () => 'Halaman Shop Sementara (M1)')->name('shop.index');
+    
