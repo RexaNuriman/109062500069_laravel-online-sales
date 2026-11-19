@@ -27,4 +27,8 @@ class UpdateProductRequest extends FormRequest
             'is_active' => ['nullable', 'boolean'], 
         ]; 
     } 
+<<<<<<< HEAD
 }
+=======
+} 
+>>>>>>> milestone/02-master-product

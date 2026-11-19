@@ -106,4 +106,8 @@ class ProductController extends Controller
  
         return $slug; 
     } 
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> milestone/02-master-product
